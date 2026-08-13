@@ -1,4 +1,6 @@
-#pragma once
+#ifndef SOUP_TYPE_HPP
+#define SOUP_TYPE_HPP
+
 #include <tuple>
 
 namespace soup::utils
@@ -21,3 +23,5 @@ namespace soup::utils
     template<typename T> using remove_cv = std::remove_cv_t<T>;
     template<typename T> using remove_ref = std::remove_reference_t<T>;
 }
+
+#endif

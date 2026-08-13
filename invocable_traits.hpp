@@ -1,4 +1,5 @@
-#pragma once
+#ifndef SOUP_INVOCABLE_TRAITS_HPP
+#define SOUP_INVOCABLE_TRAITS_HPP
 
 #include "type.hpp"
 
@@ -10,7 +11,7 @@ namespace soup::utils
         // whether type is invocable
         static constexpr bool is_invocable = false;
     };
-
+    
     template<typename RET_T, typename... ARGS_TP>
     struct invocable_traits<RET_T(ARGS_TP...)> 
     {
@@ -54,3 +55,5 @@ namespace soup::utils
         {T{forward<ARGS_TP>(args)...}};
     };
 }
+
+#endif

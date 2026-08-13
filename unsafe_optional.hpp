@@ -1,4 +1,5 @@
-#pragma once
+#ifndef SOUP_UNSAFE_OPTIONAL_HPP
+#define SOUP_UNSAFE_OPTIONAL_HPP
 
 #include "concepts.hpp"
 #include "type.hpp"
@@ -53,3 +54,5 @@ namespace soup::utils
         inline bool operator!=(const T& other) const { return get() != other; }
     };
 }
+
+#endif

@@ -1,4 +1,6 @@
-#pragma once
+#ifndef SOUP_CONTAINERS_HPP
+#define SOUP_CONTAINERS_HPP
+
 #include "utils/type.hpp"
 #include "utils/concepts.hpp"
 //#include "type_reflection/type_reflection.hpp"
@@ -28,3 +30,5 @@ namespace soup::utils
         }
     };
 }
+
+#endif

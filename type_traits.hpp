@@ -1,4 +1,5 @@
-#pragma once
+#ifndef SOUP_TYPE_TRAITS_HPP
+#define SOUP_TYPE_TRAITS_HPP
 
 #include "type.hpp"
 #include <type_traits>
@@ -35,3 +36,4 @@ namespace soup::utils
         };
 }
 
+#endif

@@ -1,5 +1,5 @@
-#ifndef TYPE_SET_HPP
-#define TYPE_SET_HPP
+#ifndef SOUP_TYPE_SET_HPP
+#define SOUP_TYPE_SET_HPP
 
 #include "basic_types.hpp"
 #include "concepts.hpp"

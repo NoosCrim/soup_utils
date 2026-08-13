@@ -1,5 +1,5 @@
-#ifndef TYPE_RELATION_HPP
-#define TYPE_RELATION_HPP
+#ifndef SOUP_TYPE_RELATION_HPP
+#define SOUP_TYPE_RELATION_HPP
 
 #include "type_set.hpp"
 namespace soup::utils
@@ -9,7 +9,7 @@ namespace soup::utils
     {
         using related = type_set<>;
         template<typename Other>
-        static constexpr bool is_related = related::contains<Other>;
+        static constexpr bool related_to = related::contains<Other>;
     };
 }
 

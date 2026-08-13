@@ -1,4 +1,6 @@
-#pragma once
+#ifndef SOUP_CONCEPTS_HPP
+#define SOUP_CONCEPTS_HPP
+
 #include "invocable_traits.hpp"
 #include "type_traits.hpp"
 #include "type.hpp"
@@ -17,7 +19,7 @@ namespace soup::utils
     concept one_of = is_one_of<TP...>;
 
     template<typename T>
-    concept invocable = invocable_traits<T>::invocable;
+    concept invocable_type = invocable_traits<T>::invocable;
 
     template<typename T, typename... ARGS>
     concept invocable_on = requires(T t, ARGS&&... args)
@@ -65,3 +67,4 @@ namespace soup::utils
     concept value_type_type = is_value_type<T, Type>;
 }
 
+#endif

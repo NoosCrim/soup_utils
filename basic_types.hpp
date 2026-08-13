@@ -1,5 +1,5 @@
-#ifndef FIXED_TYPES_HPP
-#define FIXED_TYPES_HPP
+#ifndef SOUP_FIXED_TYPES_HPP
+#define SOUP_FIXED_TYPES_HPP
 
 #include <cstdint>
 #include <stdfloat>
